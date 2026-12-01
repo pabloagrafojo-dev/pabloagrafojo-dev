@@ -1,16 +1,29 @@
-## Hi there 👋
 
-<!--
-**pabloagrafojo-dev/pabloagrafojo-dev** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# Pablo Agrafojo
 
-Here are some ideas to get you started:
+**Independent Developer · AI-Assisted Builder**
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+> 🐄 Just another cow in the corn, building digital products with AI.
+
+---
+
+## About me:
+
+I'm an independent digital builder interested in creating useful applications, exploring new AI technologies and turning ideas into real products.
+
+I use AI-assisted development tools to experiment, build and bring ideas to life.
+
+## What I Build:
+
+- 🌐 Web applications
+- 🤖 AI-powered tools
+- ⚙️ Digital solutions and automation
+- 💡 Experimental projects and new ideas
+
+## What I'm Exploring:
+
+Artificial intelligence · Software development · Digital products · Automation
+
+## Selected Projects
+
+*This space will showcase my favourite projects and applications.I appreciate your interest in my projects, and hope you enjoy them. More coming soon.*
