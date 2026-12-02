@@ -26,4 +26,16 @@ Artificial intelligence · Software development · Digital products · Automatio
 
 ## Selected Projects
 
-*This space will showcase my favourite projects and applications.I appreciate your interest in my projects, and hope you enjoy them. More coming soon.*
+### 🎛️ [APC2OBS](https://github.com/pabloagrafojo-dev/APC2OBS)
+
+Turn an Akai APC mini into a live-streaming control surface for OBS Studio.
+
+An independent personal project, built to bring physical MIDI controls to OBS Studio.
+
+- 🖥️ Windows desktop application
+- 🎹 Akai APC mini MIDI integration
+- 🎬 OBS Studio control via WebSocket
+- 📦 First public release: v1.0.0
+- 📜 Open source · MIT License
+
+[View source code](https://github.com/pabloagrafojo-dev/APC2OBS) · [Download v1.0.0](https://github.com/pabloagrafojo-dev/APC2OBS/releases)
